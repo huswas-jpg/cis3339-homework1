@@ -16,7 +16,7 @@ Duplicate students, courses, and enrollments are rejected. Deleting a student or
 
 | Software | Version |
 | --- | --- |
-| Node.js | 20.19 or newer (22 LTS recommended) |
+| Node.js | 18.18 or newer (20 or 22 LTS recommended) |
 | npm | comes with Node.js |
 | MongoDB Community Edition | 7.0 or newer, running locally on port 27017 |
 
